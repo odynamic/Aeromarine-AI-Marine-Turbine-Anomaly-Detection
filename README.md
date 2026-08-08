@@ -33,6 +33,7 @@ The system benchmarks two high-performance unsupervised algorithms to differenti
 
 - **Isolation Forest Result**
   ![Isolation Forest](assets/iforest_result.png)
+  
 - **Local Outlier Factor Result**
   ![LOF Result](assets/lof_result.png)
 
